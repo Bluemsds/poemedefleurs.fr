@@ -32,6 +32,7 @@ h2 em,h1 em{font-style:italic}
 
 /* Toussaint : masqué automatiquement à partir du 3 novembre 2026 */
 .fin-toussaint [data-toussaint]{display:none!important}
+.fin-noel [data-noel]{display:none!important}
 .bandeau{background:var(--bordeaux);color:#fbf3f0;text-align:center;padding:11px 20px;font-size:14px;letter-spacing:.3px}
 .bandeau a{color:#fbf3f0;font-weight:600}
 .bandeau .serif{font-style:italic;font-size:19px}
